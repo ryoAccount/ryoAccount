@@ -22,9 +22,9 @@
 
 <br/>
 
-<p align="center">
-  <img height="100px" src="https://count.getloli.com/@access?theme=original-new&padding=7&offset=0&align=top&scale=0.5&pixelated=1&darkmode=1"/>
-</p>
+### 2026
+
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=ryoAccount&theme=0)](https://git-wrapped.com/profiles/ryoAccount)
 
 
 <!--
